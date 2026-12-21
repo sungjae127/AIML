@@ -1,0 +1,11 @@
+Test set (11 self-filmed videos), model final_cnn
+Window accuracy: 0.678 (61/90)
+Macro-F1: 0.687
+
+class        precision  recall      f1     n
+front_kick        1.00    0.36    0.53    22
+high_block        0.91    1.00    0.95    10
+low_block         1.00    0.33    0.50    12
+punch             0.73    1.00    0.85    11
+ready             0.47    1.00    0.64    17
+side_kick         0.69    0.61    0.65    18

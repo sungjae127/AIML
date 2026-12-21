@@ -1,0 +1,18 @@
+Experiment: E3_yaw_norm
+Protocol: video-level stratified 5-fold x 3 seeds, 30 fixed epochs, no checkpoint selection
+Labels: folder labels (0 windows relabelled)
+Features: yaw-normalised per window
+Data: 48 clips, 31 source videos
+
+Fold accuracy (final epoch): mean 0.571  std 0.090  min 0.426  max 0.818
+Fold macro-F1 (final epoch): mean 0.517  std 0.096
+Pooled out-of-fold accuracy: 0.568 (1521/2679)
+[reference] best-epoch-on-val accuracy (optimistic): mean 0.670
+
+class        precision  recall      f1      n
+front_kick        0.63    0.77    0.69    633
+high_block        0.58    0.51    0.54    621
+low_block         0.45    0.48    0.46    333
+punch             0.46    0.42    0.44    525
+ready             0.33    0.33    0.33    138
+side_kick         0.76    0.68    0.72    429

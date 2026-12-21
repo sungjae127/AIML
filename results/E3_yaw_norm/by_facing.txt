@@ -1,0 +1,54 @@
+facing = degrees the hip line is turned away from facing the camera (median over clip)
+near-frontal (<45 deg)   clips 22 windows  1317  E1 0.552  E3 0.480
+turned 45-90 deg         clips 11 windows   594  E1 0.732  E3 0.690
+side/back (>=90 deg)     clips  9 windows   768  E1 0.556  E3 0.624
+paired fold diff E3-E1: mean -0.014 std 0.090, E3 better in 5/15
+    folder          clip    off   E1   E3     d
+ low_block 4blW8fL7LQ0_1  89.13 1.00 0.61 -0.39
+front_kick 6Jn_OrIFAJg_2  55.02 0.93 0.60 -0.33
+     punch _Gqg8JZEbSM_1   7.40 0.42 0.10 -0.32
+high_block RJgbzxlDvtY_2  14.77 0.38 0.08 -0.30
+high_block RJgbzxlDvtY_1  11.03 0.46 0.17 -0.28
+ side_kick 2QwtsZYG-Ds_1 108.63 0.77 0.49 -0.28
+front_kick IE0w9zXjCsA_1  25.92 0.56 0.28 -0.28
+front_kick 6Jn_OrIFAJg_3 101.13 1.00 0.72 -0.28
+high_block EMYSp5mnij0_2  47.49 0.28 0.06 -0.22
+ side_kick aYI6Rzd1caY_3  25.14 1.00 0.78 -0.22
+     ready NlsERBPIUWw_1  13.40 0.67 0.50 -0.17
+     ready nlRc8Jb1L6E_1  18.25 0.56 0.44 -0.11
+ low_block 5wyfPQmFNJo_1  14.61 0.42 0.31 -0.11
+     ready NlsERBPIUWw_2  14.37 0.59 0.49 -0.10
+ side_kick 68ayZUsrOa4_1  34.06 1.00 0.92 -0.08
+high_block 5wyfPQmFNJo_1  16.21 1.00 0.92 -0.08
+front_kick 6Jn_OrIFAJg_1  69.91 0.78 0.70 -0.07
+front_kick kgxlys-aMUo_1  59.29 0.74 0.67 -0.07
+     punch hB5GQRfAvPQ_1  26.48 0.50 0.45 -0.05
+ side_kick dS36PMQi4ww_1  37.18 0.96 0.92 -0.04
+high_block EMYSp5mnij0_1  11.06 0.76 0.73 -0.04
+     ready RJgbzxlDvtY_1  20.16 0.00 0.00  0.00
+     ready JmINUS6mHBY_1  19.67 0.33 0.33  0.00
+     ready dS36PMQi4ww_1  12.59 1.00 1.00  0.00
+     ready IE0w9zXjCsA_1  46.53 0.00 0.00  0.00
+high_block sFqmrv-TGOA_1   9.98 1.00 1.00  0.00
+     ready 6Jn_OrIFAJg_1  13.98 0.00 0.00  0.00
+high_block JmINUS6mHBY_1  14.91 0.42 0.42  0.00
+ side_kick aYI6Rzd1caY_2  38.47 0.75 0.75  0.00
+front_kick cw-OZ0opbB8_1  76.42 0.94 0.95  0.02
+front_kick HCdTof7lkpg_1  57.44 0.98 1.00  0.02
+ side_kick kjzvZFD6Tk8_1  94.50 0.63 0.65  0.02
+high_block nlRc8Jb1L6E_1  16.87 0.97 1.00  0.03
+ low_block iUF7U0MFHHM_1   3.68 0.00 0.04  0.04
+front_kick BkEDKIVt_QY_1  94.39 0.77 0.83  0.06
+ low_block nlRc8Jb1L6E_1  17.36 0.75 0.83  0.08
+ side_kick cYTXO0GWzTY_1 107.62 0.24 0.33  0.09
+high_block q55FdxFhO9U_1  47.39 0.33 0.44  0.11
+     punch 3NbpF2P_T1E_2  15.86 0.17 0.29  0.13
+     punch QGvcKJUkunA_1 128.54 0.33 0.45  0.13
+front_kick IwDOTnd331g_1  77.64 0.74 0.88  0.14
+     punch v3cq0IBqvdA_1  19.57 0.69 0.86  0.17
+ side_kick aYI6Rzd1caY_1  74.93 0.42 0.58  0.17
+high_block iUF7U0MFHHM_1 178.21 0.79 0.96  0.17
+     punch 3NbpF2P_T1E_1  13.70 0.28 0.47  0.19
+ low_block jxbcQpqzvY0_1 127.22 0.28 0.49  0.21
+ side_kick mo99YmmsssY_1 107.51 0.59 0.80  0.21
+ low_block BNCR5Y2kXFs_1  35.53 0.18 0.49  0.31

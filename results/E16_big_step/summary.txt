@@ -1,0 +1,19 @@
+Experiment: E16_big_step
+Protocol: video-level stratified 5-fold x 3 seeds, 30 fixed epochs, no checkpoint selection
+Labels: folder labels (0 windows relabelled)
+Features: raw world landmarks + training augmentation (mirror, yaw +-45 deg, scale, speed, noise)
+Model: cnn (105,670 parameters), + velocity channels, Adam, class-weighted loss, ready training windows every 3 frames, synthetic steps on punch/blocks (big, both feet), extra 0-3 cm jitter
+Data: 48 clips, 31 source videos
+
+Fold accuracy (final epoch): mean 0.699  std 0.082  min 0.539  max 0.875
+Fold macro-F1 (final epoch): mean 0.627  std 0.102
+Pooled out-of-fold accuracy: 0.703 (1880/2673)
+[reference] best-epoch-on-val accuracy (optimistic): mean 0.777
+
+class        precision  recall      f1      n
+front_kick        0.78    0.86    0.82    633
+high_block        0.79    0.72    0.75    621
+low_block         0.59    0.78    0.67    327
+punch             0.65    0.53    0.58    525
+ready             0.33    0.54    0.41    138
+side_kick         0.87    0.66    0.75    429

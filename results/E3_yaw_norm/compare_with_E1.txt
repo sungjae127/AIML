@@ -1,0 +1,17 @@
+subset                                       n     E1_kfold_baseline           E3_yaw_norm
+moving windows of action clips            2277                 0.612                 0.575
+windows of 'ready' clips                   138                 0.406                 0.326
+still windows inside action clips          264                 0.527                 0.629
+all                                       2679                 0.593                 0.568
+
+per class (moving windows of action clips / all windows of ready clips)
+  front_kick     543     0.783     0.755
+  high_block     573     0.639     0.515
+  low_block      276     0.475     0.486
+  punch          459     0.420     0.397
+  ready          138     0.406     0.326
+  side_kick      426     0.655     0.678
+
+predictions on still windows inside action clips
+  E1_kfold_baseline: {'front_kick': 112, 'punch': 52, 'low_block': 41, 'high_block': 38, 'ready': 17, 'side_kick': 4}
+  E3_yaw_norm: {'front_kick': 92, 'punch': 65, 'low_block': 39, 'high_block': 34, 'side_kick': 22, 'ready': 12}

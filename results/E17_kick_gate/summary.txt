@@ -1,0 +1,19 @@
+Experiment: E17_kick_gate
+Protocol: video-level stratified 5-fold x 3 seeds, 30 fixed epochs, no checkpoint selection
+Labels: folder labels (0 windows relabelled)
+Features: raw world landmarks + training augmentation (mirror, yaw +-45 deg, scale, speed, noise)
+Model: cnn (105,670 parameters), + velocity channels, Adam, class-weighted loss, ready training windows every 3 frames, synthetic steps on punch/blocks, extra 0-3 cm jitter, kick gate: no kick unless a foot rises 0.20 m
+Data: 48 clips, 31 source videos
+
+Fold accuracy (final epoch): mean 0.660  std 0.072  min 0.530  max 0.824
+Fold macro-F1 (final epoch): mean 0.596  std 0.082
+Pooled out-of-fold accuracy: 0.660 (1764/2673)
+[reference] best-epoch-on-val accuracy (optimistic): mean 0.771
+
+class        precision  recall      f1      n
+front_kick        0.83    0.64    0.72    633
+high_block        0.74    0.71    0.72    621
+low_block         0.56    0.83    0.67    327
+punch             0.57    0.60    0.59    525
+ready             0.28    0.57    0.38    138
+side_kick         0.92    0.59    0.72    429

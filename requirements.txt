@@ -1,0 +1,16 @@
+# Python 3.10
+torch==2.5.1
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.15.2
+matplotlib==3.10.9
+mediapipe==0.10.21
+opencv-python==4.11.0.86
+protobuf==4.25.3
+pytubefix==11.4.0
+tqdm==4.67.1
+viser==1.1.1
+# 보고서 PPT를 다시 만들 때만 필요 (scripts/make_report_pptx.py)
+python-pptx==1.0.2
+lxml==6.2.0
+pillow==12.3.0

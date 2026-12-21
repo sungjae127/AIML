@@ -1,0 +1,19 @@
+Experiment: E15_step_jitter_clean
+Protocol: video-level stratified 5-fold x 3 seeds, 30 fixed epochs, no checkpoint selection
+Labels: folder labels (0 windows relabelled)
+Features: raw world landmarks + training augmentation (mirror, yaw +-45 deg, scale, speed, noise)
+Model: cnn (105,670 parameters), + velocity channels, Adam, class-weighted loss, ready training windows every 3 frames, keypoints cleaned (swap fix + Hampel + Savitzky-Golay), synthetic steps on punch/blocks, extra 0-3 cm jitter
+Data: 48 clips, 31 source videos
+
+Fold accuracy (final epoch): mean 0.711  std 0.071  min 0.583  max 0.824
+Fold macro-F1 (final epoch): mean 0.635  std 0.080
+Pooled out-of-fold accuracy: 0.711 (1900/2673)
+[reference] best-epoch-on-val accuracy (optimistic): mean 0.767
+
+class        precision  recall      f1      n
+front_kick        0.79    0.82    0.81    633
+high_block        0.81    0.72    0.76    621
+low_block         0.63    0.81    0.71    327
+punch             0.63    0.57    0.60    525
+ready             0.34    0.57    0.42    138
+side_kick         0.86    0.68    0.76    429

@@ -1,0 +1,8 @@
+{
+  "front_kick": 0,
+  "high_block": 1,
+  "low_block": 2,
+  "punch": 3,
+  "ready": 4,
+  "side_kick": 5
+}

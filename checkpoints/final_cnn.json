@@ -1,0 +1,27 @@
+{
+  "model": "cnn",
+  "labels": {
+    "front_kick": 0,
+    "high_block": 1,
+    "low_block": 2,
+    "punch": 3,
+    "ready": 4,
+    "side_kick": 5
+  },
+  "seq_length": 30,
+  "epochs": 30,
+  "lr": 0.001,
+  "batch_size": 16,
+  "seed": 0,
+  "n_clips": 48,
+  "n_windows": 1054,
+  "augment": true,
+  "velocity": true,
+  "class_weight": true,
+  "ready_stride": 3,
+  "step_aug": true,
+  "big_step": false,
+  "jitter_aug": true,
+  "clean": false,
+  "trained_on": "data\\raw_keypoints"
+}

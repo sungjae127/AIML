@@ -1,0 +1,19 @@
+Experiment: E5_label_fix
+Protocol: video-level stratified 5-fold x 3 seeds, 30 fixed epochs, no checkpoint selection
+Labels: folder labels (0 windows relabelled)
+Features: raw world landmarks
+Model: cnn (73,990 parameters)
+Data: 48 clips, 31 source videos
+
+Fold accuracy (final epoch): mean 0.655  std 0.103  min 0.470  max 0.795
+Fold macro-F1 (final epoch): mean 0.578  std 0.113
+Pooled out-of-fold accuracy: 0.663 (1773/2673)
+[reference] best-epoch-on-val accuracy (optimistic): mean 0.762
+
+class        precision  recall      f1      n
+front_kick        0.79    0.78    0.79    633
+high_block        0.70    0.73    0.72    621
+low_block         0.54    0.58    0.56    327
+punch             0.52    0.50    0.51    525
+ready             0.43    0.40    0.41    138
+side_kick         0.76    0.73    0.75    429

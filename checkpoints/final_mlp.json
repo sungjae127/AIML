@@ -1,0 +1,20 @@
+{
+  "model": "mlp",
+  "labels": {
+    "front_kick": 0,
+    "high_block": 1,
+    "low_block": 2,
+    "punch": 3,
+    "ready": 4,
+    "side_kick": 5
+  },
+  "seq_length": 30,
+  "epochs": 30,
+  "lr": 0.001,
+  "batch_size": 16,
+  "seed": 0,
+  "n_clips": 48,
+  "n_windows": 891,
+  "augment": false,
+  "trained_on": "data\\raw_keypoints"
+}

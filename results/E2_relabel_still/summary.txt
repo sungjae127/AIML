@@ -1,0 +1,17 @@
+Experiment: E2_relabel_still
+Protocol: video-level stratified 5-fold x 3 seeds, 30 fixed epochs, no checkpoint selection
+Labels: still windows (<0.15 m) relabelled ready (88 windows relabelled)
+Data: 48 clips, 31 source videos
+
+Fold accuracy (final epoch): mean 0.549  std 0.097  min 0.357  max 0.761
+Fold macro-F1 (final epoch): mean 0.507  std 0.098
+Pooled out-of-fold accuracy: 0.555 (1487/2679)
+[reference] best-epoch-on-val accuracy (optimistic): mean 0.629
+
+class        precision  recall      f1      n
+front_kick        0.62    0.68    0.65    543
+high_block        0.68    0.57    0.62    573
+low_block         0.41    0.51    0.45    276
+punch             0.43    0.40    0.41    459
+ready             0.43    0.45    0.44    402
+side_kick         0.69    0.67    0.68    426

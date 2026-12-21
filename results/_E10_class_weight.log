@@ -1,0 +1,38 @@
+48 clips, 31 source videos, 5 folds x 3 seeds, 30 epochs (fixed)
+windows per label: {'front_kick': 211, 'high_block': 207, 'low_block': 109, 'punch': 175, 'ready': 46, 'side_kick': 143} | relabelled: 0
+seed 0 fold 0: val videos  7, windows 170, acc 0.747 (best epoch 0.747)
+seed 0 fold 1: val videos  6, windows 180, acc 0.672 (best epoch 0.739)
+seed 0 fold 2: val videos  6, windows 176, acc 0.756 (best epoch 0.835)
+seed 0 fold 3: val videos  6, windows 216, acc 0.648 (best epoch 0.704)
+seed 0 fold 4: val videos  6, windows 149, acc 0.866 (best epoch 0.926)
+seed 1 fold 0: val videos  7, windows 233, acc 0.734 (best epoch 0.777)
+seed 1 fold 1: val videos  6, windows 216, acc 0.616 (best epoch 0.755)
+seed 1 fold 2: val videos  6, windows 151, acc 0.695 (best epoch 0.788)
+seed 1 fold 3: val videos  6, windows 176, acc 0.812 (best epoch 0.875)
+seed 1 fold 4: val videos  6, windows 115, acc 0.600 (best epoch 0.704)
+seed 2 fold 0: val videos  7, windows 238, acc 0.630 (best epoch 0.744)
+seed 2 fold 1: val videos  6, windows 169, acc 0.586 (best epoch 0.822)
+seed 2 fold 2: val videos  6, windows 193, acc 0.772 (best epoch 0.870)
+seed 2 fold 3: val videos  6, windows 149, acc 0.631 (best epoch 0.758)
+seed 2 fold 4: val videos  6, windows 142, acc 0.570 (best epoch 0.627)
+
+Experiment: E10_class_weight
+Protocol: video-level stratified 5-fold x 3 seeds, 30 fixed epochs, no checkpoint selection
+Labels: folder labels (0 windows relabelled)
+Features: raw world landmarks + training augmentation (mirror, yaw +-45 deg, scale, speed, noise)
+Model: cnn (105,670 parameters), + velocity channels, Adam, class-weighted loss
+Data: 48 clips, 31 source videos
+
+Fold accuracy (final epoch): mean 0.689  std 0.086  min 0.570  max 0.866
+Fold macro-F1 (final epoch): mean 0.613  std 0.091
+Pooled out-of-fold accuracy: 0.690 (1844/2673)
+[reference] best-epoch-on-val accuracy (optimistic): mean 0.778
+
+class        precision  recall      f1      n
+front_kick        0.77    0.83    0.80    633
+high_block        0.78    0.69    0.73    621
+low_block         0.59    0.75    0.66    327
+punch             0.61    0.52    0.56    525
+ready             0.37    0.56    0.45    138
+side_kick         0.79    0.69    0.74    429
+Saved: D:\AIML\AI_ML_UnityProject\AI_ML_Python_Final\final_project\results\E10_class_weight

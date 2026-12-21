@@ -1,0 +1,17 @@
+subset                                       n     E1_kfold_baseline      E2_relabel_still
+moving windows of action clips            2277                 0.612                 0.574
+windows of 'ready' clips                   138                 0.406                 0.609
+still windows inside action clips          264                 0.527                 0.360
+all                                       2679                 0.593                 0.555
+
+per class (moving windows of action clips / all windows of ready clips)
+  front_kick     543     0.783     0.681
+  high_block     573     0.639     0.574
+  low_block      276     0.475     0.507
+  punch          459     0.420     0.397
+  ready          138     0.406     0.609
+  side_kick      426     0.655     0.674
+
+predictions on still windows inside action clips
+  E1_kfold_baseline: {'front_kick': 112, 'punch': 52, 'low_block': 41, 'high_block': 38, 'ready': 17, 'side_kick': 4}
+  E2_relabel_still: {'ready': 95, 'front_kick': 55, 'punch': 42, 'high_block': 32, 'low_block': 27, 'side_kick': 13}

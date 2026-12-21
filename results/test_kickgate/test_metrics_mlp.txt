@@ -1,0 +1,11 @@
+Test set (11 self-filmed videos), model final_mlp
+Window accuracy: 0.544 (49/90)
+Macro-F1: 0.537
+
+class        precision  recall      f1     n
+front_kick        0.40    0.09    0.15    22
+high_block        0.24    1.00    0.38    10
+low_block         1.00    0.17    0.29    12
+punch             0.62    0.91    0.74    11
+ready             1.00    0.82    0.90    17
+side_kick         1.00    0.61    0.76    18

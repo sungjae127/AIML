@@ -1,0 +1,12 @@
+clip,label,source,start_s,end_s,duration_s,note
+ready/ready_1.mp4,ready,TestVideo.mp4,0.0,3.4,3.4,start
+punch/punch_1.mp4,punch,TestVideo.mp4,3.6,9.6,6.0,"horse stance, 3 reps"
+ready/ready_2.mp4,ready,TestVideo.mp4,10.2,12.4,2.2,between punch and low block
+low_block/low_block_1.mp4,low_block,TestVideo.mp4,12.6,19.4,6.8,3 reps
+ready/ready_3.mp4,ready,TestVideo.mp4,19.8,22.0,2.2,between low block and high block
+high_block/high_block_1.mp4,high_block,TestVideo.mp4,22.2,28.0,5.8,3 reps
+ready/ready_4.mp4,ready,TestVideo.mp4,28.6,30.2,1.6,before front kick
+front_kick/front_kick_1.mp4,front_kick,TestVideo.mp4,30.4,42.2,11.8,4 kicks with fighting stance pauses
+ready/ready_5.mp4,ready,TestVideo.mp4,43.0,44.2,1.2,before side kick
+side_kick/side_kick_1.mp4,side_kick,TestVideo.mp4,44.4,54.4,10.0,side kicks
+ready/ready_6.mp4,ready,TestVideo.mp4,55.0,57.2,2.2,end; a cat walks in

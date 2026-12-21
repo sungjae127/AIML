@@ -1,0 +1,19 @@
+Experiment: E8_standard_skeleton
+Protocol: video-level stratified 5-fold x 3 seeds, 30 fixed epochs, no checkpoint selection
+Labels: folder labels (0 windows relabelled)
+Features: raw world landmarks, rescaled to the reference skeleton + training augmentation (mirror, yaw +-45 deg, scale, speed, noise)
+Model: cnn (73,990 parameters), Adam
+Data: 48 clips, 31 source videos
+
+Fold accuracy (final epoch): mean 0.682  std 0.083  min 0.514  max 0.805
+Fold macro-F1 (final epoch): mean 0.606  std 0.082
+Pooled out-of-fold accuracy: 0.685 (1830/2673)
+[reference] best-epoch-on-val accuracy (optimistic): mean 0.767
+
+class        precision  recall      f1      n
+front_kick        0.79    0.86    0.82    633
+high_block        0.76    0.77    0.76    621
+low_block         0.56    0.69    0.62    327
+punch             0.52    0.49    0.50    525
+ready             0.29    0.19    0.23    138
+side_kick         0.83    0.70    0.76    429

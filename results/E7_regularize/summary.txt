@@ -1,0 +1,19 @@
+Experiment: E7_regularize
+Protocol: video-level stratified 5-fold x 3 seeds, 30 fixed epochs, no checkpoint selection
+Labels: folder labels (0 windows relabelled)
+Features: raw world landmarks + training augmentation (mirror, yaw +-45 deg, scale, speed, noise)
+Model: cnn (73,990 parameters), conv dropout 0.20, AdamW weight decay 0.01
+Data: 48 clips, 31 source videos
+
+Fold accuracy (final epoch): mean 0.682  std 0.088  min 0.521  max 0.801
+Fold macro-F1 (final epoch): mean 0.622  std 0.076
+Pooled out-of-fold accuracy: 0.685 (1832/2673)
+[reference] best-epoch-on-val accuracy (optimistic): mean 0.778
+
+class        precision  recall      f1      n
+front_kick        0.83    0.87    0.85    633
+high_block        0.71    0.75    0.73    621
+low_block         0.54    0.67    0.60    327
+punch             0.53    0.47    0.50    525
+ready             0.32    0.30    0.31    138
+side_kick         0.88    0.72    0.79    429

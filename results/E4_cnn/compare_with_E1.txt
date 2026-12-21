@@ -1,0 +1,17 @@
+subset                                       n     E1_kfold_baseline                E4_cnn
+moving windows of action clips            2277                 0.612                 0.683
+windows of 'ready' clips                   138                 0.406                 0.420
+still windows inside action clips          264                 0.527                 0.602
+all                                       2679                 0.593                 0.662
+
+per class (moving windows of action clips / all windows of ready clips)
+  front_kick     543     0.783     0.785
+  high_block     573     0.639     0.716
+  low_block      276     0.475     0.659
+  punch          459     0.420     0.505
+  ready          138     0.406     0.420
+  side_kick      426     0.655     0.718
+
+predictions on still windows inside action clips
+  E1_kfold_baseline: {'front_kick': 112, 'punch': 52, 'low_block': 41, 'high_block': 38, 'ready': 17, 'side_kick': 4}
+  E4_cnn: {'front_kick': 87, 'punch': 64, 'low_block': 54, 'high_block': 40, 'ready': 16, 'side_kick': 3}

@@ -1,0 +1,36 @@
+# 영상은 올리지 않는다 (저작권·개인정보). 출처와 구간은 data/raw_videos/segments.csv 에 있다.
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+data/raw_videos/_source/
+
+# 스크립트로 다시 만들 수 있는 것
+data/processed/
+data/dataset/*.npy
+data/test_cache/
+data/output/
+
+# 이전 과제(과제 3) 자료와 제출 파일
+data/analysis/
+data/archive_swing/
+*.pptx
+*.zip
+make_github_folder.py
+
+# 기타
+__pycache__/
+*.pyc
+.vscode/
+
+# 직접 촬영한 사람의 얼굴이 나오는 캡처, 시험 실행 결과
+results/test*/failures/
+results/trial_*/
+
+# 이 프로젝트에서 쓰지 않는 예전 파일
+data/raw_keypoints/*.npz
+scripts/p1_2_post_processing_original.py
+scripts/p1_3_compare.py
+scripts/ex2_mnist.py
+unity/

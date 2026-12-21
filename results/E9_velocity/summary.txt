@@ -1,0 +1,19 @@
+Experiment: E9_velocity
+Protocol: video-level stratified 5-fold x 3 seeds, 30 fixed epochs, no checkpoint selection
+Labels: folder labels (0 windows relabelled)
+Features: raw world landmarks + training augmentation (mirror, yaw +-45 deg, scale, speed, noise)
+Model: cnn (105,670 parameters), + velocity channels, Adam
+Data: 48 clips, 31 source videos
+
+Fold accuracy (final epoch): mean 0.701  std 0.080  min 0.577  max 0.881
+Fold macro-F1 (final epoch): mean 0.626  std 0.095
+Pooled out-of-fold accuracy: 0.703 (1879/2673)
+[reference] best-epoch-on-val accuracy (optimistic): mean 0.785
+
+class        precision  recall      f1      n
+front_kick        0.77    0.85    0.81    633
+high_block        0.77    0.74    0.76    621
+low_block         0.57    0.78    0.66    327
+punch             0.59    0.54    0.56    525
+ready             0.45    0.28    0.35    138
+side_kick         0.82    0.71    0.76    429

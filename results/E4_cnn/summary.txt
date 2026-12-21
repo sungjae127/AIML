@@ -1,0 +1,19 @@
+Experiment: E4_cnn
+Protocol: video-level stratified 5-fold x 3 seeds, 30 fixed epochs, no checkpoint selection
+Labels: folder labels (0 windows relabelled)
+Features: raw world landmarks
+Model: cnn (73,990 parameters)
+Data: 48 clips, 31 source videos
+
+Fold accuracy (final epoch): mean 0.653  std 0.115  min 0.461  max 0.792
+Fold macro-F1 (final epoch): mean 0.579  std 0.109
+Pooled out-of-fold accuracy: 0.662 (1773/2679)
+[reference] best-epoch-on-val accuracy (optimistic): mean 0.756
+
+class        precision  recall      f1      n
+front_kick        0.78    0.81    0.80    633
+high_block        0.74    0.70    0.72    621
+low_block         0.50    0.60    0.54    333
+punch             0.51    0.50    0.50    525
+ready             0.42    0.42    0.42    138
+side_kick         0.80    0.72    0.76    429

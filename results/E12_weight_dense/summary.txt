@@ -1,0 +1,19 @@
+Experiment: E12_weight_dense
+Protocol: video-level stratified 5-fold x 3 seeds, 30 fixed epochs, no checkpoint selection
+Labels: folder labels (0 windows relabelled)
+Features: raw world landmarks + training augmentation (mirror, yaw +-45 deg, scale, speed, noise)
+Model: cnn (105,670 parameters), + velocity channels, Adam, class-weighted loss, ready training windows every 3 frames
+Data: 48 clips, 31 source videos
+
+Fold accuracy (final epoch): mean 0.703  std 0.070  min 0.592  max 0.886
+Fold macro-F1 (final epoch): mean 0.620  std 0.098
+Pooled out-of-fold accuracy: 0.701 (1874/2673)
+[reference] best-epoch-on-val accuracy (optimistic): mean 0.774
+
+class        precision  recall      f1      n
+front_kick        0.77    0.84    0.80    633
+high_block        0.80    0.68    0.74    621
+low_block         0.56    0.80    0.66    327
+punch             0.63    0.55    0.59    525
+ready             0.41    0.54    0.46    138
+side_kick         0.85    0.69    0.76    429

@@ -1,0 +1,12 @@
+video,true,detected_frames,cnn_window_acc,cnn_video_pred,cnn_windows,mlp_window_acc,mlp_video_pred,mlp_windows
+front_kick_1.mp4,front_kick,354,0.364,front_kick,22,0.091,high_block,22
+high_block_1.mp4,high_block,174,1.0,high_block,10,1.0,high_block,10
+low_block_1.mp4,low_block,204,0.25,ready,12,0.167,punch,12
+punch_1.mp4,punch,180,1.0,punch,11,0.909,punch,11
+ready_1.mp4,ready,102,1.0,ready,5,0.8,ready,5
+ready_2.mp4,ready,66,1.0,ready,3,1.0,ready,3
+ready_3.mp4,ready,66,1.0,ready,3,1.0,ready,3
+ready_4.mp4,ready,48,1.0,ready,2,1.0,ready,2
+ready_5.mp4,ready,36,1.0,ready,1,0.0,high_block,1
+ready_6.mp4,ready,66,1.0,ready,3,0.667,ready,3
+side_kick_1.mp4,side_kick,299,0.889,side_kick,18,0.611,side_kick,18

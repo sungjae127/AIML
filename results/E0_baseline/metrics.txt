@@ -1,0 +1,9 @@
+Validation accuracy: 0.613 (147/240)
+
+class        precision  recall      f1     n
+front_kick        0.54    0.90    0.68    21
+high_block        0.77    0.61    0.68    82
+low_block         0.55    0.46    0.50    39
+punch             0.32    0.75    0.45    28
+ready             0.50    0.08    0.14    12
+side_kick         0.97    0.66    0.78    58

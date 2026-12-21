@@ -1,0 +1,17 @@
+Experiment: E1_kfold_baseline
+Protocol: video-level stratified 5-fold x 3 seeds, 30 fixed epochs, no checkpoint selection
+Labels: folder labels (0 windows relabelled)
+Data: 48 clips, 31 source videos
+
+Fold accuracy (final epoch): mean 0.586  std 0.088  min 0.400  max 0.733
+Fold macro-F1 (final epoch): mean 0.524  std 0.098
+Pooled out-of-fold accuracy: 0.593 (1589/2679)
+[reference] best-epoch-on-val accuracy (optimistic): mean 0.692
+
+class        precision  recall      f1      n
+front_kick        0.70    0.81    0.75    633
+high_block        0.68    0.62    0.65    621
+low_block         0.37    0.41    0.39    333
+punch             0.46    0.42    0.44    525
+ready             0.38    0.41    0.39    138
+side_kick         0.72    0.66    0.69    429

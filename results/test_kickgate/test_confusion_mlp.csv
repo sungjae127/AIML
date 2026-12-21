@@ -1,0 +1,7 @@
+true,front_kick,high_block,low_block,punch,ready,side_kick
+front_kick,2,18,0,2,0,0
+high_block,0,10,0,0,0,0
+low_block,0,7,2,3,0,0
+punch,0,1,0,10,0,0
+ready,0,3,0,0,14,0
+side_kick,3,3,0,1,0,11

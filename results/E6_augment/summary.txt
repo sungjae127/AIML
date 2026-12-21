@@ -1,0 +1,19 @@
+Experiment: E6_augment
+Protocol: video-level stratified 5-fold x 3 seeds, 30 fixed epochs, no checkpoint selection
+Labels: folder labels (0 windows relabelled)
+Features: raw world landmarks + training augmentation (mirror, yaw +-45 deg, scale, speed, noise)
+Model: cnn (73,990 parameters)
+Data: 48 clips, 31 source videos
+
+Fold accuracy (final epoch): mean 0.690  std 0.081  min 0.564  max 0.822
+Fold macro-F1 (final epoch): mean 0.616  std 0.075
+Pooled out-of-fold accuracy: 0.693 (1853/2673)
+[reference] best-epoch-on-val accuracy (optimistic): mean 0.785
+
+class        precision  recall      f1      n
+front_kick        0.78    0.87    0.82    633
+high_block        0.76    0.76    0.76    621
+low_block         0.60    0.83    0.70    327
+punch             0.55    0.46    0.50    525
+ready             0.19    0.12    0.15    138
+side_kick         0.81    0.69    0.74    429

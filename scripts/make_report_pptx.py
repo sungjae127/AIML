@@ -709,7 +709,7 @@ def build(prs, layout, parts):
         B("올리지 않는 것", b=True, c=RED, after=3),
         B("원본·잘라낸 영상, 데모 영상 (.gitignore)", bullet=1, after=3),
         B("GitHub", b=True, c=BLUE, after=1),
-        B("github.com/sungjae127/AIML", s=11.5, after=2),
+        B("https://github.com/sungjae127/AIML", s=11.5, after=2),
     ], size=12)
     rows = [["순서", "명령", "만드는 것"],
             ["0. 설치", "Python 3.10\npip install -r requirements.txt", ""],
@@ -805,6 +805,15 @@ def main():
             for sid in chosen:
                 e = etree.SubElement(lst, f"{{{ns14}}}sldId")
                 e.set("id", sid)
+
+    # make the repository address clickable
+    for sl in prs.slides:
+        for sh in sl.shapes:
+            if sh.has_text_frame:
+                for para in sh.text_frame.paragraphs:
+                    for r in para.runs:
+                        if r.text.startswith("https://github.com/"):
+                            r.hyperlink.address = r.text
 
     prs.save(args.out)
     print("saved", args.out, "slides:", len(prs.slides))
